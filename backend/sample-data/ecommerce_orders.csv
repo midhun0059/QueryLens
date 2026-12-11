@@ -1,0 +1,9 @@
+order_id,order_date,region,category,product_name,quantity,unit_price,total_amount
+101,2025-01-05,North America,Electronics,Studio Monitor 27,2,499.00,998.00
+102,2025-01-12,Europe,Furniture,Ergonomic Mesh Chair,3,389.00,1167.00
+103,2025-02-03,Asia Pacific,Accessories,Mechanical Keyboard,5,149.00,745.00
+104,2025-02-18,North America,Audio,Noise-Canceling Headset,4,279.00,1116.00
+105,2025-03-09,Europe,Electronics,Thunderbolt Dock,6,229.00,1374.00
+106,2025-03-22,Latin America,Furniture,Standing Desk Frame,2,540.00,1080.00
+107,2025-04-11,North America,Electronics,4K Streaming Webcam,5,169.00,845.00
+108,2025-04-27,Asia Pacific,Electronics,Studio Monitor 27,4,499.00,1996.00

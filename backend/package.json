@@ -1,0 +1,29 @@
+{
+  "name": "sql-data-sandbox-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Interactive SQL & Data Sandbox with Natural Language-to-Chart",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "sql",
+    "sqlite",
+    "gemini",
+    "nl2sql",
+    "express",
+    "chartjs",
+    "data-sandbox"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "sql.js": "^1.12.0"
+  }
+}
